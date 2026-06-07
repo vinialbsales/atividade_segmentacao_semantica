@@ -1,0 +1,14 @@
+data/
+outputs_test/
+__pycache__/
+*.pyc
+.gradle/
+.idea/
+android/.gradle/
+android/build/
+android/app/build/
+local.properties
+outputs/*.pt
+outputs/pet_unet_fp32.tflite
+outputs/teste_tflite.png
+outputs/visualization_epoch_*.png
